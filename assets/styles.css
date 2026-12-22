@@ -405,3 +405,63 @@ dialog#bookingDialog::backdrop{background:rgba(4,6,8,.78);backdrop-filter:blur(4
   .nav-desktop,.header-cta{display:none}
   .menu-toggle{display:flex}
 }
+
+/* Homepage guide cards */
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.guide-card{display:flex;flex-direction:column;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px 24px;transition:border-color .2s,transform .2s}
+.guide-card:hover{border-color:rgba(216,174,59,.45);transform:translateY(-2px)}
+.guide-card .kicker{margin-bottom:12px;white-space:nowrap;flex:none;font-size:13px}
+.guide-card h3{font-size:28px;margin-bottom:10px;min-height:3.15em}
+.guide-card p:not(.kicker){color:var(--muted);font-size:15.5px;flex:1}
+.guide-card .link-arrow{align-self:flex-start;margin-top:8px}
+@media (max-width:900px){.guide-grid{grid-template-columns:1fr}.guide-card h3{min-height:0}}
+
+/* Guide / article pages */
+.guide-hero{position:relative;padding:72px 0 44px;border-bottom:1px solid var(--line);
+  background-image:linear-gradient(rgba(244,242,236,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(244,242,236,.035) 1px,transparent 1px);
+  background-size:44px 44px;background-position:center}
+.guide-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% 0%,rgba(216,174,59,.10),transparent 60%);pointer-events:none}
+.guide-wrap{position:relative;width:min(820px,100% - 48px);margin-inline:auto}
+.guide-hero h1{font-size:clamp(40px,5.4vw,68px);font-weight:800;margin:18px 0 16px;line-height:.98}
+.guide-hero .lead{max-width:68ch}
+.guide-meta{margin:18px 0 0;color:var(--muted);font-size:14.5px;font-family:var(--mono);letter-spacing:.04em}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;padding:0;list-style:none;font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2)}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--gold-2)}
+.crumbs li+li::before{content:"/";margin-right:8px;color:var(--muted-2)}
+.guide-body{padding:44px 0 24px}
+.guide-doc{color:#C9CED5;font-size:17px;line-height:1.75}
+.guide-doc h2{font-size:clamp(28px,3vw,38px);color:var(--text);margin:48px 0 14px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:96px}
+.guide-doc h2:first-of-type{margin-top:8px;padding-top:0;border-top:0}
+.guide-doc h3{font-family:var(--sans);font-size:19px;font-weight:700;text-transform:none;letter-spacing:0;color:var(--text);margin:28px 0 8px}
+.guide-doc p{margin:0 0 14px}
+.guide-doc ul,.guide-doc ol{margin:0 0 16px;padding-left:22px}
+.guide-doc li{margin:6px 0;padding-left:4px}
+.guide-doc li::marker{color:var(--gold)}
+.guide-doc a{color:#7FD6D2;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(47,168,164,.5)}
+.guide-doc a:hover{text-decoration-color:var(--teal)}
+.guide-doc strong{color:var(--text);font-weight:600}
+.guide-answer{background:var(--surface);border:1px solid var(--line-2);border-left:4px solid var(--gold);border-radius:12px;padding:20px 22px;margin:0 0 8px}
+.guide-answer p:last-child{margin-bottom:0}
+.guide-note{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0;color:var(--muted);font-size:15.5px}
+.guide-steps{display:grid;gap:14px;margin:8px 0 20px}
+.guide-step{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.guide-step h3{margin-top:0}
+.guide-step p:last-child{margin-bottom:0}
+.guide-compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:8px 0 20px}
+.guide-compare .compare{margin:0}
+.guide-related{padding:24px 0 8px}
+.guide-related h2{font-size:clamp(28px,3vw,38px);margin-bottom:18px}
+.guide-related-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.guide-related-list a{display:block;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--text)}
+.guide-related-list a:hover{border-color:rgba(216,174,59,.45);color:var(--gold-2)}
+.guide-related-list span{display:block;color:var(--muted);font-size:14.5px;margin-top:4px}
+.guide-faq{padding:24px 0 40px}
+.guide-faq .faq-layout{grid-template-columns:1fr}
+.guide-faq .faq-head{position:static}
+@media (max-width:640px){
+  .guide-hero{padding:52px 0 36px}
+  .guide-body{padding:32px 0 16px}
+  .guide-doc{font-size:16px}
+  .guide-compare{grid-template-columns:1fr}
+}
