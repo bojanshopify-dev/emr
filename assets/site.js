@@ -1,6 +1,6 @@
 /* Excel Media Recruiting site script: mobile menu, booking modal, Driver DNA ad audit */
 (() => {
-  const BOOKING_URL = 'https://api.leadconnectorhq.com/widget/booking/d4tCtMl5HKlXJ5Hx6RZk';
+  const BOOKING_URL = 'https://api.leadconnectorhq.com/widget/booking/VvcJKT1nr8szLIpp0NPc';
 
   // Mobile menu
   const toggle = document.getElementById('menuToggle');

@@ -1,4 +1,16 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/hbm-express-quiz",
+      "destination": "https://apply.excelmediarecruiting.com/hbm-express",
+      "permanent": true
+    },
+    {
+      "source": "/freight-one-quiz",
+      "destination": "https://apply.excelmediarecruiting.com/freight-one-landing",
+      "permanent": true
+    }
+  ]
 }
