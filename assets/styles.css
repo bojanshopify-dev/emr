@@ -407,7 +407,7 @@ dialog#bookingDialog::backdrop{background:rgba(4,6,8,.78);backdrop-filter:blur(4
 }
 
 /* Homepage guide cards */
-.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .guide-card{display:flex;flex-direction:column;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px 24px;transition:border-color .2s,transform .2s}
 .guide-card:hover{border-color:rgba(216,174,59,.45);transform:translateY(-2px)}
 .guide-card .kicker{margin-bottom:12px;white-space:nowrap;flex:none;font-size:13px}
@@ -423,6 +423,7 @@ dialog#bookingDialog::backdrop{background:rgba(4,6,8,.78);backdrop-filter:blur(4
 .guide-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% 0%,rgba(216,174,59,.10),transparent 60%);pointer-events:none}
 .guide-wrap{position:relative;width:min(820px,100% - 48px);margin-inline:auto}
 .guide-hero h1{font-size:clamp(40px,5.4vw,68px);font-weight:800;margin:18px 0 16px;line-height:.98}
+.nowrap{white-space:nowrap}
 .guide-hero .lead{max-width:68ch}
 .guide-meta{margin:18px 0 0;color:var(--muted);font-size:14.5px;font-family:var(--mono);letter-spacing:.04em}
 .crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;padding:0;list-style:none;font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2)}
